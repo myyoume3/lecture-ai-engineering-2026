@@ -212,5 +212,6 @@ STEP 5の質問を2回送信し、どちらもLambdaからBedrockへリクエス
      期限を過ぎても発展を続ける場合は「後で行う」を選んで予定の時期を書き、片付けたらこの欄を書き直して push します。 -->
 
 - 片付けの状況：済 
-- `terraform destroy` の最後の行：
+- `terraform destroy` の最後の行：Destroy complete! Resources: 36 destroyed.
 - state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+バケット simplechat-tfstate-[アカウント ID]-us-east-1 を削除しました。
