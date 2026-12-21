@@ -43,33 +43,26 @@
 - 取り組んだレベル：基礎
 ## 使った環境
 
-- 環境：VS Code
-- リポジトリ：open-quri
-- LLM_PROVIDER：gemini
-- モデル：gemini-3.5-flash-lite
-- 教材インデックス：aie-index-gemini.zip
-- インデックス配置先：apps/demo-api/data/index.sqlite
+- VS Code
+- LLM_PROVIDER: gemini
+- モデル: gemini-3.5-flash-lite
+- インデックス: aie-index-gemini.zip
+- 配置先: apps/demo-api/data/index.sqlite
 
 ## 実施結果
 
-`pnpm dev`を実行し、learning-appとdemo-apiが起動することを確認した。
+`pnpm dev`を実行し、demo-apiとlearning-appが起動することを確認した。
 
-しかし、画面から質問を送信すると、
+しかし、質問を送信すると、
 
-> AIの応答を生成できませんでした。しばらくしてからもう一度お試しください。
+「AIの応答を生成できませんでした。しばらくしてからもう一度お試しください。」
 
-と表示され、回答が返らなかった。そのため、質問に対する回答とtraceを確認できなかった。
-
-また、ブラウザのNetworkでは、`/v1/users/me`へのリクエストが`401 Unauthorized`となっていた。
+と表示され、回答が返らなかった。そのため、traceも確認できなかった。
 
 ## 判定
 
-回答が返らず、traceも生成されなかったため、検索結果・根拠・回答内容の確認までは実施できなかった。
+回答とtraceを確認できなかったため、検索結果、根拠、回答内容の評価は未実施。
 
 ## 気づいたこと
 
-`index.sqlite`を所定の場所に配置し、Gemini用の設定を行っても、ユーザー認証またはAPI接続でエラーが発生すると、回答生成まで進められないことが分かった。
-
-## 宿題の結果
-
-実行環境の準備と起動確認までは完了したが、回答生成とtraceの確認は未完了である
+環境構築とサーバー起動まではできたが、回答生成の段階でエラーが発生した。
